@@ -3,56 +3,56 @@
 
 ## The File menu:
 
-![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
+![File menu](https://github.  com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.  png)
 
 
-1 Open one or more file(s) to read.
-2 Open one or more Dir(s) to read.
-3 Open RTSP player managed by QtMultimedia player.
+1 Open one or more file(s) to read.  
+2 Open one or more Dir(s) to read.  
+3 Open RTSP player managed by QtMultimedia player.  
 
 
 <a name="Displaymenu"></a><H1 align="right"> [Top](#top) </H1>
 
 ## The Display menu:
 
-![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
+![Display menu](https://github.  com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.  png)
 
 
-1 Toggle full screen or double click on the video.
-2 Hide or show video control bar or right click on the video.
-3 If checked,video control bar is hide when mouse lost focus and display when mouse move .
-4 Display playlist Widget.
-5 Display settings Widget.
-6 Wrote info in the terminal about the curent video playing.
-7 Display VCA (Video Content Analysis) submenu.
-8 Activate all VCA functions.
-9 Desctivate all VCA functions.
-10 Activate/Desctivate common VCA.
-11 Activate/Desctivate Motion Detection.
-12 Activate/Desctivate POS Information Overlay.
-13 Activate/Desctivate Temperature Information.
-14 Activate/Desctivate Picture Information Overlay.
-15 Activate/Desctivate Thermal Imaging Information.
-16 Not yet implemented.
-17 Not yet implemented.
+1 Toggle full screen or double click on the video.  
+2 Hide or show video control bar or right click on the video.  
+3 If checked,video control bar is hide when mouse lost focus and display when mouse move.  
+4 Display playlist Widget.  
+5 Display settings Widget.  
+6 Wrote info in the terminal about the curent video playing.  
+7 Display VCA (Video Content Analysis) submenu.  
+8 Activate all VCA functions.  
+9 Desctivate all VCA functions.  
+10 Activate/Desctivate common VCA.  
+11 Activate/Desctivate Motion Detection.  
+12 Activate/Desctivate POS Information Overlay.  
+13 Activate/Desctivate Temperature Information.  
+14 Activate/Desctivate Picture Information Overlay.  
+15 Activate/Desctivate Thermal Imaging Information.  
+16 Not yet implemented.  
+17 Not yet implemented.  
 
 <a name="Playercontrols"></a><H1 align="right"> [Top](#top) </H1>
 
 ## The Player controls:
 
-![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
+![Player controls](https://github.  com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.  png)
 
 
-You will find all standard comand of a player, like stop, play, pause and so on.
-The bigest slider can adjust position either by click and move or scroll.
-Extra feature are reverse play, play frame one by one and snapshot.
-The status bar display curent file name, start time, end time and day.
+You will find all standard comand of a player, like stop, play, pause and so on.  
+The bigest slider can adjust position either by click and move or scroll.  
+Extra feature are reverse play, play frame one by one and snapshot.  
+The status bar display curent file name, start time, end time and day.  
 
 <a name="Miscellaneousfeatures"></a><H1 align="right"> [Top](#top) </H1>
 
 ## Miscellaneous features:
 
 
-Using the mouse scroll make a primitive zoom, make a pause read before is recomanded.
-After a zoom, use the maintened left click of the mouse and move will move the picture.
+Using the mouse scroll make a primitive zoom, make a pause read before is recomanded.  
+After a zoom, use the maintened left click of the mouse and move will move the picture.  
 
