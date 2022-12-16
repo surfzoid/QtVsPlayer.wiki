@@ -11,8 +11,6 @@ The File menu:<a name="Filemenu"></a>
 
 The Display menu:<a name="Displaymenu"></a>
 
-Source: https://prograide.com/pregunta/5868/comment-creer-un-lien-vers-une-ancre-nommee-dans-multimarkdown
-
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
 
 
