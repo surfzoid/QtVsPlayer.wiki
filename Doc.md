@@ -1,5 +1,5 @@
 
-The File menu:
+[[The File menu:]]
 
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
 
@@ -9,7 +9,7 @@ The File menu:
 3 Open RTSP player managed by QtMultimedia player.
 ```
 
-The Display menu:
+[[The Display menu:]]
 
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
 
