@@ -1,4 +1,6 @@
 
+<a name="Top">
+
 ## The File menu:<a name="Filemenu"></a>
 
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
@@ -9,9 +11,9 @@
 3 Open RTSP player managed by QtMultimedia player.
 ```
 
-## The Display menu:<a name="Displaymenu"></a>
 
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
+
 
 ```
 1 Toggle full screen or double click on the video.
@@ -35,7 +37,8 @@
 
 ## The Player controls:<a name="Playercontrols"></a>
 
-[Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
+![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
+
 
 ```
 You will find all standard comand of a player, like stop, play, pause and so on.
@@ -44,7 +47,9 @@ Extra feature are reverse play, play frame one by one and snapshot.
 The status bar display curent file name, start time, end time and day.
 ```
 
+
 ## Miscellaneous features:<a name="Miscellaneousfeatures"></a>
+
 
 ```
 Using the mouse scroll make a primitive zoom, make a pause read before is recomanded.
