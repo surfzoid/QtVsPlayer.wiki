@@ -58,14 +58,14 @@ After a zoom, use the maintened left click of the mouse and move will move the p
 
 ![RTSP player](https://github.com/surfzoid/QtVsPlayer/wiki/pics/RTSPPlayer.png)
 
-click on Video or PTZ menu open the submenu. 
+click on Video or PTZ menu, open the submenu. 
 1 In the future, will pause the stream.  
-2 Set the speed of pan til move.  
+2 Set the speed of pan tilt move.  
 3 Ask to the device to start/force a manual record.  
 4 Take a snapshot directly from device.  
-5 Select a patrol to start(select same patrol in the list start it again).  
-6 Select a preset to start(select same preset in the list start it again). 
-7 Select a device to watch(select same device in the list start it again). 
+5 Select a patrol to call(select same patrol in the list call it again).  
+6 Select a preset to call(select same preset in the list call it again). 
+7 Select a device to watch(select same device in the list watch it again). 
 
 <a name="rtspvideomenu"></a><H1 align="right"> [Top](#top) </H1>
 
@@ -81,9 +81,16 @@ click on Video or PTZ menu open the submenu.
 
 ## The RTSP PTZ menu:
 
-![RTSP video menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/RTSPPTZMenu.png)
+![RTSP PTZ menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/RTSPPTZMenu.png)
  
 1 Open the save submenu.  
 2 Save preset name(in the future, will read and save directly from the device).  
 3 Save patrol name(in the future, will read directly from the device).  
-3 Soft reboot the device.  
+3 Soft reboot the device. 
+
+<a name="RTSPMiscellaneousfeatures"></a><H1 align="right"> [Top](#top) </H1>
+
+## The RTSP miscellaneous features:
+ 
+For PTZ devices, a right click on the picture, send pan tilt commands.  
+Scroll the mouse will zoom in/out.  
