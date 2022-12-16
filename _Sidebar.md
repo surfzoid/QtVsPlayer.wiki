@@ -5,5 +5,5 @@ QtVsPlayer Documentations
 - [[Intro]]
 - [[Concrete case]]
 - [[Doc]]
-    - [Display menu](#Displaymenu)
+    - [Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/Doc#Displaymenu)
 - [stat](https://qii404.me/github-release-statistics/?repo=/surfzoid/QtVsPlayer/)
