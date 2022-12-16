@@ -10,7 +10,7 @@
 2 Open one or more Dir(s) to read.
 3 Open RTSP player managed by QtMultimedia player.
 ```
-[Top](#Top)
+<H1 align="center"> [Top](#Top) </H1>
 <a name="Displaymenu"></a>
 
 ## The Display menu:
