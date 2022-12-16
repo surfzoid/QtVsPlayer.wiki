@@ -1,5 +1,5 @@
 <a name="Filemenu"></a>
-<a name="Top"></a>
+<a name="top"></a>
 
 ## The File menu:
 
@@ -11,7 +11,7 @@
 3 Open RTSP player managed by QtMultimedia player.
 ```
 
-<a name="Displaymenu"></a><H1 align="right"> [Top](#Top) </H1>
+<a name="Displaymenu"></a><H1 align="right"> [Top](#top) </H1>
 
 ## The Display menu:
 
@@ -36,7 +36,7 @@
 16 Not yet implemented.
 17 Not yet implemented.
 ```
-<a name="Playercontrols"></a>
+<a name="Playercontrols"></a><H1 align="right"> [Top](#top) </H1>
 
 ## The Player controls:
 
@@ -48,7 +48,7 @@ The bigest slider can adjust position either by click and move or scroll.
 Extra feature are reverse play, play frame one by one and snapshot.
 The status bar display curent file name, start time, end time and day.
 ```
-<a name="Miscellaneousfeatures"></a>
+<a name="Miscellaneousfeatures"></a><H1 align="right"> [Top](#top) </H1>
 
 ## Miscellaneous features:
 
