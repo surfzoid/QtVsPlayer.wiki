@@ -1,14 +1,23 @@
-# QtVsPlayer
+
 The File menu:
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
-
-    1 Open one or more file(s) to read.
-    2 Open one or more Dir(s) to read.
-    3 Open RTSP player managed by QtMultimedia player.
-
+```
+1 Open one or more file(s) to read.
+2 Open one or more Dir(s) to read.
+3 Open RTSP player managed by QtMultimedia player.
+```
 The Display menu:
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
 
-    1 Open one or more file(s) to read.
-    2 Open one or more Dir(s) to read.
-    3 Open RTSP player managed by QtMultimedia player.
+```
+1 Toggle full screen or double click on the video.
+2 Hide or show video control bar or right click on the video.
+3 If checked,video control bar is hide when mouse lost focus and display when mouse move .
+4 Display playlist Widget.
+5 Display settings Widget.
+6 Wrote info in the terminal about the curent video playing.
+7 Display VCA (Video Content Analysis) submenu.
+2 Hide or show video control bar or right click on the video.
+2 Hide or show video control bar or right click on the video.
+2 Hide or show video control bar or right click on the video.
+```
