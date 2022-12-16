@@ -35,7 +35,7 @@
 
 ## The Player controls:<a name="Playercontrols"></a>
 
-![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
+[Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
 
 ```
 You will find all standard comand of a player, like stop, play, pause and so on.
