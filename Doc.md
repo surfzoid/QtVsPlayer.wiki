@@ -46,12 +46,3 @@ Extra feature are reverse play, play frame one by one and snapshot.
 The status bar display curent file name, start time, end time and day.
 ```
 
-
-
-## Miscellaneous features:<a name="Miscellaneousfeatures"></a>
-
-
-```
-Using the mouse scroll make a primitive zoom, make a pause read before is recomanded.
-After a zoom, use the maintened left click of the mouse and move will move the picture.
-```
