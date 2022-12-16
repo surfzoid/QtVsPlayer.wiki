@@ -1,5 +1,4 @@
 
-<a name="Top"></a>
 
 ## The File menu:<a name="Filemenu"></a>
 
