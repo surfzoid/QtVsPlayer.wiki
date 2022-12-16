@@ -1,13 +1,18 @@
 
 The File menu:
+
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
+
 ```
 1 Open one or more file(s) to read.
 2 Open one or more Dir(s) to read.
 3 Open RTSP player managed by QtMultimedia player.
 ```
+
 The Display menu:
+
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
+
 
 ```
 1 Toggle full screen or double click on the video.
@@ -17,7 +22,14 @@ The Display menu:
 5 Display settings Widget.
 6 Wrote info in the terminal about the curent video playing.
 7 Display VCA (Video Content Analysis) submenu.
-2 Hide or show video control bar or right click on the video.
-2 Hide or show video control bar or right click on the video.
-2 Hide or show video control bar or right click on the video.
+8 Activate all VCA functions.
+9 Desctivate all VCA functions.
+10 Activate/Desctivate common VCA.
+11 Activate/Desctivate Motion Detection.
+12 Activate/Desctivate POS Information Overlay.
+13 Activate/Desctivate Temperature Information.
+14 Activate/Desctivate Picture Information Overlay.
+15 Activate/Desctivate Thermal Imaging Information.
+16 Not yet implemented.
+17 Not yet implemented.
 ```
