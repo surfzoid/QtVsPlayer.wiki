@@ -9,7 +9,7 @@ The File menu:<a name="Filemenu"></a>
 3 Open RTSP player managed by QtMultimedia player.
 ```
 
-[[The Display menu:]]<a name="Displaymenu"></a>
+The Display menu:<a name="Displaymenu"></a>
 
 Source: https://prograide.com/pregunta/5868/comment-creer-un-lien-vers-une-ancre-nommee-dans-multimarkdown
 
