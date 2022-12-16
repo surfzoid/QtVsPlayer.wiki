@@ -36,7 +36,7 @@
 17 Not yet implemented.
 ```
 
-## The Player controls:<a name="Playercontrols"></a>
+## The Player controls:<a name="Playercontrols"></a><H1 align="right"> [Top](#Top) </H1>
 
 ![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
 
@@ -49,7 +49,7 @@ The status bar display curent file name, start time, end time and day.
 ```
 
 
-## Miscellaneous features:<a name="Miscellaneousfeatures"></a>
+## Miscellaneous features:<a name="Miscellaneousfeatures"></a><H1 align="right"> [Top](#Top) </H1>
 
 
 ```
