@@ -1,5 +1,5 @@
 
-<a name="Top">
+<a name="Top"></a>
 
 ## The File menu:<a name="Filemenu"></a>
 
@@ -48,7 +48,7 @@ Extra feature are reverse play, play frame one by one and snapshot.
 The status bar display curent file name, start time, end time and day.
 ```
 
-<H1 align="right"> [Top](#Top) </H1>
+
 
 ## Miscellaneous features:<a name="Miscellaneousfeatures"></a>
 
