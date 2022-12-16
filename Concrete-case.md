@@ -1,10 +1,11 @@
 ### At my office 
 I have 3 cameras and 1 NVR :
+```
     * DS-2CD2746G2-IZS verry good IA, never false positive
     * DS-2DE4225IW-DE poor IA, lot of false positive
     * DS-7608NXI-I2 / S midle IA, some false positive
     * DS-2CD2086G2-I verry good IA, never false positive
-
+```
 The NVR manage only DS-2DE4225IW-DE to reduce false positive.
 
 A Glinet router with Openvpn client and a computer runing Linux mageia 8.
