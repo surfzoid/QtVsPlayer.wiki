@@ -3,7 +3,7 @@
 
 ## The File menu:
 
-![File menu](https://github.  com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.  png)
+![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
 
 
 1 Open one or more file(s) to read.  
@@ -15,7 +15,7 @@
 
 ## The Display menu:
 
-![Display menu](https://github.  com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.  png)
+![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
 
 
 1 Toggle full screen or double click on the video.  
@@ -40,7 +40,7 @@
 
 ## The Player controls:
 
-![Player controls](https://github.  com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.  png)
+![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
 
 
 You will find all standard comand of a player, like stop, play, pause and so on.  
