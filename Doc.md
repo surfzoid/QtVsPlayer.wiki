@@ -1,6 +1,4 @@
 
-<a name="Top">
-
 ## The File menu:<a name="Filemenu"></a>
 
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
@@ -11,6 +9,7 @@
 3 Open RTSP player managed by QtMultimedia player.
 ```
 
+## The Display menu:<a name="Displaymenu"></a>
 
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
 
