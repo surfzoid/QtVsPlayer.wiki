@@ -1,5 +1,6 @@
+<a name="Filemenu"></a>
 
-## [[The File menu:]]<a name="Filemenu"></a>
+## The File menu:
 
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
 
@@ -8,11 +9,11 @@
 2 Open one or more Dir(s) to read.
 3 Open RTSP player managed by QtMultimedia player.
 ```
+<a name="Displaymenu"></a>
 
-## [[The Display menu:]]<a name="Displaymenu"></a>
+## The Display menu:
 
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
-
 
 ```
 1 Toggle full screen or double click on the video.
@@ -33,11 +34,11 @@
 16 Not yet implemented.
 17 Not yet implemented.
 ```
+<a name="Playercontrols"></a>
 
-## [[The Player controls:]]<a name="Playercontrols"></a>
+## The Player controls:
 
 ![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
-
 
 ```
 You will find all standard comand of a player, like stop, play, pause and so on.
@@ -45,10 +46,9 @@ The bigest slider can adjust position either by click and move or scroll.
 Extra feature are reverse play, play frame one by one and snapshot.
 The status bar display curent file name, start time, end time and day.
 ```
+<a name="Miscellaneousfeatures"></a>
 
-
-## [[Miscellaneous features:]]<a name="Miscellaneousfeatures"></a>
-
+## Miscellaneous features:
 
 ```
 Using the mouse scroll make a primitive zoom, make a pause read before is recomanded.
