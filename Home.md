@@ -4,5 +4,3 @@
 * [[Concrete case]]
 * [[Doc]]
 
-# Intro
-
