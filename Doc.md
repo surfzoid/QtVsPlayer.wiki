@@ -9,7 +9,9 @@
 3 Open RTSP player managed by QtMultimedia player.
 ```
 
-[[The Display menu:]]
+[[The Display menu:]]<a name="Display menu"></a>
+
+Source: https://prograide.com/pregunta/5868/comment-creer-un-lien-vers-une-ancre-nommee-dans-multimarkdown
 
 ![Display menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/DisplayMenu.png)
 
