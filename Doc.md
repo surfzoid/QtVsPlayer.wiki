@@ -1,2 +1,2 @@
 The File menu:
-![File menu](pic/FileMenu.png)
+![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pic/FileMenu.png)
