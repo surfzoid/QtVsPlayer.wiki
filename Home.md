@@ -1,5 +1,8 @@
-Welcome to the QtVsPlayer wiki!
+###### Welcome to the QtVsPlayer wiki!
 
-* [Intro](Intro.md)
+* [[Intro]]
 * [Concrete case](Concretecase.md)
 * [Doc](Doc.md)
+
+# Intro
+
