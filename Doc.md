@@ -1,5 +1,5 @@
 
-<<The File menu:>>
+<The File menu:>
 
 ![File menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/FileMenu.png)
 
