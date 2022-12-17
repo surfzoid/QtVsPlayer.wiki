@@ -64,7 +64,7 @@ click on Video or PTZ menu, open the sub menu.
 3 Ask to the device to start/force a manual record.  
 4 Take a snapshot directly from device.  
 5 Select a patrol to call(select same patrol in the list call it again).  
-6 Select a preset to call(select same preset in the list call it again). 
+6 Select a preset to call(select same preset in the list call it again).  
 7 Select a device to watch(select same device in the list watch it again). 
 
 <a name="rtspvideomenu"></a><H1 align="right"> [Top](#top) </H1>
