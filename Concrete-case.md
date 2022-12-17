@@ -8,9 +8,9 @@ I have 3 cameras and 1 NVR :
 ```
 The NVR manage only DS-2DE4225IW-DE to reduce false positive.
 
-A Glinet router with Openvpn client and a computer runing Linux mageia 8.
-On the computer i have crontabs for the folowing :
-HikNetExtractor evry 1 minute, because the python script manage already running.
+A Glinet router with Openvpn client and a computer running Linux Mageia 8.
+On the computer i have crontabs for the following :
+HikNetExtractor every 1 minute, because the python script manage already running.
 It extract recorded video from devices to a USB Disk.
 A bash script run every minutes, with handle of already running to Rsync USB Disk to home.
 
