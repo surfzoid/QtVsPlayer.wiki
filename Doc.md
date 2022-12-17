@@ -22,15 +22,15 @@
 4 Display playlist Widget.  
 5 Display settings Widget.  
 6 Write infos in the terminal about the curent video playing.  
-7 Display VCA (Video Content Analysis) submenu.  
+7 Display VCA (Video Content Analysis) sub menu.  
 8 Activate all VCA functions.  
-9 Desctivate all VCA functions.  
-10 Activate/Desctivate common VCA.  
-11 Activate/Desctivate Motion Detection.  
-12 Activate/Desctivate POS Information Overlay.  
-13 Activate/Desctivate Temperature Information.  
-14 Activate/Desctivate Picture Information Overlay.  
-15 Activate/Desctivate Thermal Imaging Information.  
+9 Deactivate all VCA functions.  
+10 Activate/Deactivate common VCA.  
+11 Activate/Deactivate Motion Detection.  
+12 Activate/Deactivate POS Information Overlay.  
+13 Activate/Deactivate Temperature Information.  
+14 Activate/Deactivate Picture Information Overlay.  
+15 Activate/Deactivate Thermal Imaging Information.  
 16 Not yet implemented.  
 17 Not yet implemented.  
 
@@ -41,7 +41,7 @@
 ![Player controls](https://github.com/surfzoid/QtVsPlayer/wiki/pics/PlayerControls.png)
 
 You will find all standard command of a player, like stop, play, pause and so on.  
-The bigest slider can adjust position either by click and move or scroll.  
+The biggest slider can adjust position either by click and move or scroll.  
 Extra feature are reverse play, play frame one by one and snapshot.  
 The status bar display curent file name, start time, end time and day.  
 
@@ -49,8 +49,8 @@ The status bar display curent file name, start time, end time and day.
 
 ## Miscellaneous features:
 
-Using the mouse scroll make a primitive zoom, make a pause read before is recomanded.  
-After a zoom, use the maintened left click of the mouse and move will move the picture.  
+Using the mouse scroll make a primitive zoom, make a pause read before is recommended.  
+After a zoom, use the maintained left click of the mouse and move will move the picture.  
 
 <a name="rtspplayer"><H1 align="right"> [Top](#top) </H1>
 
@@ -58,7 +58,7 @@ After a zoom, use the maintened left click of the mouse and move will move the p
 
 ![RTSP player](https://github.com/surfzoid/QtVsPlayer/wiki/pics/RTSPPlayer.png)
 
-click on Video or PTZ menu, open the submenu. 
+click on Video or PTZ menu, open the sub menu. 
 1 In the future, will pause the stream.  
 2 Set the speed of pan tilt move.  
 3 Ask to the device to start/force a manual record.  
@@ -74,7 +74,7 @@ click on Video or PTZ menu, open the submenu.
 ![RTSP video menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/rtspvideomenu.png)
  
 1 Select the proportion/ratio of the image.  
-2 Select the chanel of the device, main, secondary, fluent ....  
+2 Select the channel of the device, main, secondary, fluent ....  
 3 Display in the terminal metadatas of the stream.  
 
 <a name="RTSPPTZMenu"></a><H1 align="right"> [Top](#top) </H1>
@@ -83,7 +83,7 @@ click on Video or PTZ menu, open the submenu.
 
 ![RTSP PTZ menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/RTSPPTZMenu.png)
  
-1 Open the save submenu.  
+1 Open the save sub menu.  
 2 Save preset name(in the future, will read and save directly from the device).  
 3 Save patrol name(in the future, will read directly from the device).  
 3 Soft reboot the device. 
