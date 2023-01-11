@@ -84,8 +84,8 @@ click on Video or PTZ menu, open the sub menu.
 ![RTSP PTZ menu](https://github.com/surfzoid/QtVsPlayer/wiki/pics/RTSPPTZMenu.png)
  
 1 Open the save sub menu.  
-2 Save preset name(in the future, will read and save directly from the device).  
-3 Save patrol name(in the future, will read directly from the device).  
+2 Save preset name in local setting file, preset are loaded from device, to save a preset, press enter after edit it.  
+3 Save patrol name in local setting file(in the future, will read directly from the device).  
 3 Soft reboot the device. 
 
 <a name="RTSPMiscellaneousfeatures"></a><H1 align="right"> [Top](#top) </H1>
