@@ -92,5 +92,5 @@ After a zoom, use the maintained left click of the mouse and move will move the 
 
 ## The RTSP miscellaneous features:
  
-For PTZ devices, a right click on the picture, send pan tilt commands.  
-Scroll the mouse will zoom in/out.  
+For PTZ devices, use arrows to send pan tilt commands.  
+Scroll the mouse zoom in/out.  
