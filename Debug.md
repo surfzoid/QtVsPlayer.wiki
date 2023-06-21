@@ -14,7 +14,7 @@ sysctl -n kernel.core_pattern > oldvalue
 echo "core.%e.%p" > /proc/sys/kernel/core_pattern
 exit
 
-#open other therminal or start QtVsPlayer from menu/desktop.
+#open other terminal or start QtVsPlayer from menu/desktop.
 QtVsPlayer
 
 #return in the first terminal 
