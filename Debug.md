@@ -1,6 +1,6 @@
 ### Debug procedure:
  
-<a name="Universal method"></a>
+<a name="Universal-method"></a>
 <a name="top"></a>
 
 ## Universal method:  
