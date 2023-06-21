@@ -18,7 +18,7 @@ QtVsPlayer Documentations
         * [RTSP PTZ menu](https://github.com/surfzoid/QtVsPlayer/wiki/Doc#RTSPPTZMenu)
         * [RTSP miscellaneous features](https://github.com/surfzoid/QtVsPlayer/wiki/Doc#RTSPMiscellaneousfeatures)
 - [[Debug]]
-    * [Universal method](https://github.com/surfzoid/QtVsPlayer/wiki/Debug#Universal method)
+    * [Universal method](https://github.com/surfzoid/QtVsPlayer/wiki/Debug#Universal-method)
 
 ##### 📚 Statistics:
 
